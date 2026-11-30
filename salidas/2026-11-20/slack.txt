@@ -73,4 +73,6 @@ Alerta | Dato | Desde
 
 ------------------------------------------------------------
 
+[Ver detalle y cifras]
+
   1 alerta más en el reporte completo. La acción de cada alerta, el detalle y los gráficos están en el reporte.

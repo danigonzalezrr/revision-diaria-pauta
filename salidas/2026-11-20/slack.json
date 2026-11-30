@@ -780,6 +780,19 @@
       "color": "#DCDBD5",
       "blocks": [
         {
+          "type": "actions",
+          "elements": [
+            {
+              "type": "button",
+              "text": {
+                "type": "plain_text",
+                "text": "Ver detalle y cifras"
+              },
+              "url": "https://github.com/danigonzalezrr/revision-diaria-pauta/actions/runs/46531403746"
+            }
+          ]
+        },
+        {
           "type": "context",
           "elements": [
             {
