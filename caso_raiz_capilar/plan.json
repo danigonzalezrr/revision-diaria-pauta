@@ -1,0 +1,20 @@
+{
+ "etapa1": {
+  "dias": 6,
+  "Search | Marca": 26000,
+  "PMax | Catálogo": 22000,
+  "Search | Genéricas": 0,
+  "Retargeting": 15000,
+  "Advantage+ | Shopping": 40000,
+  "Prospección | Broad": 0
+ },
+ "etapa2": {
+  "dias": 4,
+  "Search | Marca": 40000,
+  "PMax | Catálogo": 81000,
+  "Search | Genéricas": 0,
+  "Retargeting": 30000,
+  "Advantage+ | Shopping": 66000,
+  "Prospección | Broad": 0
+ }
+}

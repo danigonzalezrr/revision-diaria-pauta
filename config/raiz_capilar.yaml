@@ -1,0 +1,98 @@
+# Configuración de la revisión diaria para un cliente.
+# Para sumar otro cliente: copiar este archivo, cambiar valores y apuntar a su carpeta de datos.
+
+cliente: Raíz Capilar
+moneda: CLP
+carpeta_datos: datos/raiz_capilar
+
+periodo:
+  inicio: 2026-11-01
+  fin: 2026-11-30
+
+presupuesto:
+  total: 8000000
+  plataformas:
+    google: 4400000
+    meta: 3600000
+
+objetivo:
+  ventas: 150            # ventas desde medios pagados, medidas en la fuente oficial
+  ticket: 35000          # ticket promedio del plan
+
+# La fuente oficial de ventas es GA4. Estas fuentes / medios cuentan como "medios pagados".
+fuentes_pagadas:
+  google: ["google / cpc"]
+  meta: ["facebook / paid"]
+
+# Medios de GA4 que se consideran de pago. Si aparece una fuente con uno de estos medios que no está
+# en fuentes_pagadas, el sistema avisa (sus compras no se estarían contando).
+medios_de_pago: ["cpc", "ppc", "paid", "cpm", "cpv", "display", "paidsocial", "paid_social", "ads"]
+
+# Cambios planificados de presupuesto. Un cambio anotado aquí se informa como "cambio registrado" y no
+# como alerta; uno que NO está anotado se alerta. Como este archivo vive en git, queda el historial de
+# quién anotó qué y cuándo.
+cambios_registrados: []
+#  - campana: "Search | Genéricas"
+#    desde: 2026-11-21
+#    nota: "Pausada hasta el Black Friday (plan del 21/11)"
+
+# Términos que identifican búsquedas de la marca (minúsculas, sin tildes).
+terminos_marca: ["raiz capilar"]
+
+# Campañas cuyo nombre contiene este texto se tratan como retargeting (no se evalúa fatiga de prospección).
+patron_retargeting: "retargeting"
+# Campaña de Search que captura la marca (para medir si PMax le quita búsquedas).
+patron_campana_marca: "marca"
+
+# Eventos comerciales. Fechas oficiales, con hora de inicio y término si se conocen.
+# El sistema compara con el MISMO EVENTO del año anterior (no con las mismas fechas de calendario). Mientras no
+# exista ese archivo no proyecta el efecto del evento ni propone cómo repartir el saldo: dice qué hay que exportar.
+eventos:
+  - nombre: Black Friday
+    inicio: 2026-11-27
+    fin: 2026-11-30
+    fuente: "Cámara de Comercio de Santiago: de las 00:00 del viernes 27/11 a las 23:59 del lunes 30/11, sin adelanto oficial"
+    anio_anterior:              # Black Friday 2025 (CCS): viernes 28/11 a lunes 01/12/2025
+      inicio: 2025-11-28
+      fin: 2025-12-01
+    dias_previos_alerta: 10
+
+# GA4 del año anterior (mismo formato que ga4_compras_por_fuente.csv), del 07/11/2025 al 03/12/2025 o más.
+# Si existe, el sistema calcula cuánto subieron las ventas en el evento, qué día partió el alza (adelanto),
+# qué pasó la semana previa (pausa) y cómo repartir el saldo. Si no existe, lo pide.
+archivo_anio_anterior: ga4_compras_por_fuente_anio_anterior.csv
+
+# Los reportes de términos y de insights de PMax no traen fecha: son acumulados del mismo período que los diarios.
+# El sistema comprueba que cuadren con el diario y los omite cuando se revisa un día pasado.
+archivos:
+  google_diario: google_ads_diario.csv
+  google_terminos: google_terminos_busqueda.csv
+  google_pmax_insights: google_pmax_terminos_insights.csv
+  meta_diario: meta_ads_diario.csv
+  ga4: ga4_compras_por_fuente.csv
+
+umbrales:
+  pacing_desvio: 0.10                 # gasto acumulado vs esperado lineal
+  salto_gasto_diario: 0.40            # gasto del día vs mediana de los 7 días previos
+  cambio_nivel_gasto: 0.40            # subida sostenida del gasto de una campaña vs sus primeros 7 días
+  caida_nivel_gasto: 0.40             # caída sostenida del gasto de una campaña vs sus primeros 7 días
+  dias_sin_compras_sitio: 2           # días seguidos con 0 compras en todo GA4 para avisar caída del evento de compra
+  cuadre_plataforma_ga4: 1.25         # conversiones de plataforma / compras GA4 (últimos 7 días)
+  sesiones_por_clic_desvio: 0.25      # caída de sesiones GA4 por clic vs mediana del mes (UTM rotas)
+  cpa_vs_objetivo: 1.20               # CPA GA4 últimos 7 días vs CPA objetivo
+  cpa_campana_vs_objetivo: 2.00       # CPA de plataforma por campaña (últimos 7 días) vs CPA objetivo
+  frecuencia_prospeccion: 3.0
+  caida_ctr: 0.30                     # CTR últimos 7 días vs primeros 7 días
+  termino_sin_conversion_vs_cpa: 1.0  # gasto de un término sin conversiones vs CPA objetivo
+  marca_en_pmax: 0.30                 # parte de las conversiones de PMax que viene de búsquedas de marca
+  caida_impresiones_marca: 0.30
+  ticket_desvio: 0.10
+  caida_conversion_sitio: 0.25        # tasa de conversión del sitio, 7 días vs 7 días previos
+  diferencia_reportes: 0.02           # reporte de términos vs diario
+  dias_ventana: 7
+  evento_alza: 0.50                   # año anterior: un día cuenta como alza si vende 50% más que la base
+  evento_semana_previa: 0.15          # año anterior: la semana previa es pausa o adelanto si se aleja 15% de la base
+  evento_dias_vigilancia: 5           # desde cuántos días antes del evento se vigila si la demanda ya llegó (adelanto)
+  evento_dias_recientes: 2            # días recientes que se comparan con los 7 anteriores durante el evento
+  dias_minimos_para_evaluar: 5        # antes de esto no se alerta por costo por venta ni proyección (muestra insuficiente)
+  ventas_minimas_para_ticket: 10      # ventas mínimas para comparar el ticket real con el del plan

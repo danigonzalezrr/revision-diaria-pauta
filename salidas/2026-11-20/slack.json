@@ -1,0 +1,794 @@
+{
+  "text": ":rotating_light: Raíz Capilar: revisión diaria del sábado 21/11/2026: 3 alertas críticas y 9 altas.",
+  "blocks": [
+    {
+      "type": "header",
+      "text": {
+        "type": "plain_text",
+        "text": "Raíz Capilar: revisión diaria del sábado 21/11/2026"
+      }
+    },
+    {
+      "type": "context",
+      "elements": [
+        {
+          "type": "mrkdwn",
+          "text": "Datos al 20/11 (día 20 de 30). Ventas según GA4. *3 críticas, 9 altas.*"
+        }
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "color": "#CCFF3D",
+      "blocks": [
+        {
+          "type": "table",
+          "column_settings": [
+            {
+              "is_wrapped": true
+            },
+            {
+              "is_wrapped": true
+            }
+          ],
+          "rows": [
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "127 de 150\n",
+                        "style": {
+                          "bold": true
+                        }
+                      },
+                      {
+                        "type": "text",
+                        "text": "Ventas pagadas (GA4)\n"
+                      },
+                      {
+                        "type": "text",
+                        "text": "Esperadas a hoy: 100",
+                        "style": {
+                          "italic": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "81,4%\n",
+                        "style": {
+                          "bold": true
+                        }
+                      },
+                      {
+                        "type": "text",
+                        "text": "Gasto del mes\n"
+                      },
+                      {
+                        "type": "text",
+                        "text": "$6.510.864 de $8.000.000, con 66,7% del mes",
+                        "style": {
+                          "italic": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "$68.700\n",
+                        "style": {
+                          "bold": true
+                        }
+                      },
+                      {
+                        "type": "text",
+                        "text": "Costo por venta, últimos 7 días\n"
+                      },
+                      {
+                        "type": "text",
+                        "text": "Objetivo $53.333; mes $51.267",
+                        "style": {
+                          "italic": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "149 a 158\n",
+                        "style": {
+                          "bold": true
+                        }
+                      },
+                      {
+                        "type": "text",
+                        "text": "Ventas al cierre, respetando presupuesto\n"
+                      },
+                      {
+                        "type": "text",
+                        "text": "Sin cambios: 181 ventas y $10.240.308",
+                        "style": {
+                          "italic": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": ":new: Nuevas desde la revisión con datos al 19/11 (2): Prospección | Broad: costo por venta muy sobre el objetivo; Baja la tasa de conversión de todo el sitio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "color": "#DCDBD5",
+      "blocks": [
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Qué hay que hacer*\n:red_circle: *3* críticas      :large_orange_circle: *9* altas      :large_yellow_circle: *5* medias      :new: *2* nuevas hoy"
+          }
+        },
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": "*CRÍTICAS: ACTUAR HOY*"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "color": "#E5401C",
+      "blocks": [
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": ":red_circle: *CRÍTICA*   HACE MÁS DE 7 DÍAS"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Pacing: gasto fuera de ritmo*"
+          }
+        },
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "El presupuesto se agota el 24/11"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": ">*Qué hacer:* Bajar a $148.914/día para cerrar en presupuesto. Para repartir ese saldo entre los días previos y Black Friday falta el año anterior: sin ese dato no se propone un reparto."
+          }
+        }
+      ]
+    },
+    {
+      "color": "#E5401C",
+      "blocks": [
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": ":red_circle: *CRÍTICA*   HACE MÁS DE 7 DÍAS"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*PMax | Catálogo: más gasto desde el 09/11 sin más ventas en GA4*"
+          }
+        },
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "$723.444 de gasto extra y -1,5 ventas en GA4; lo que ganó lo perdió Search | Marca"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": ">*Qué hacer:* Volver PMax | Catálogo a su nivel previo (~$59.553/día) salvo que GA4 muestre retorno. Revisar si le está quitando ventas a Search | Marca."
+          }
+        }
+      ]
+    },
+    {
+      "color": "#E5401C",
+      "blocks": [
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": ":red_circle: *CRÍTICA*   HACE MÁS DE 7 DÍAS"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": "*Meta reporta más ventas que GA4*"
+          }
+        },
+        {
+          "type": "header",
+          "text": {
+            "type": "plain_text",
+            "text": "26 compras según la plataforma, 13 según GA4 (últimos 7 días)"
+          }
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": ">*Qué hacer:* Decidir presupuesto con GA4, no con la plataforma. Revisar ventana de atribución, conversiones por visualización y si se cuentan clientes que ya compraban. En Advantage+ | Shopping, revisar primero si el evento de compra se registra dos veces (píxel y API de conversiones sin deduplicar, o evento duplicado)."
+          }
+        }
+      ]
+    },
+    {
+      "color": "#F2A600",
+      "blocks": [
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": "*ALTAS: RESOLVER ESTA SEMANA*"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "column_settings": [
+            {
+              "is_wrapped": true
+            },
+            {
+              "is_wrapped": true
+            },
+            {
+              "align": "left"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "Alerta",
+                        "style": {
+                          "bold": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "Dato",
+                        "style": {
+                          "bold": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "Desde",
+                        "style": {
+                          "bold": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "emoji",
+                        "name": "large_orange_circle"
+                      },
+                      {
+                        "type": "text",
+                        "text": " Advantage+ | Shopping: su gasto extra sí vendió, pero Prospección | Broad cayó y Meta no vende más en GA4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "+9,3 ventas propias a $48.083 cada una; Prospección | Broad perdió 8,7"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "hace más de 7 días"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "emoji",
+                        "name": "large_orange_circle"
+                      },
+                      {
+                        "type": "text",
+                        "text": " Advantage+ | Shopping reporta más ventas que todo Meta en GA4"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "pasa en 6 días"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "día 6"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "emoji",
+                        "name": "large_orange_circle"
+                      },
+                      {
+                        "type": "text",
+                        "text": " Costo por venta (GA4) sobre el objetivo"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "$68.700 en 7 días vs $53.333"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "día 3"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "emoji",
+                        "name": "large_orange_circle"
+                      },
+                      {
+                        "type": "text",
+                        "text": " Search | Genéricas: costo por venta muy sobre el objetivo"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "$173.748 por venta en 7 días"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "hace más de 7 días"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "emoji",
+                        "name": "large_orange_circle"
+                      },
+                      {
+                        "type": "text",
+                        "text": " Prospección | Broad: costo por venta muy sobre el objetivo"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "$247.398 por venta en 7 días, dato de plataforma"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "nueva hoy"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "emoji",
+                        "name": "large_orange_circle"
+                      },
+                      {
+                        "type": "text",
+                        "text": " Prospección | Broad: audiencia saturada y anuncios desgastados"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "frecuencia 4,17, CTR 1,14% a 0,58%"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "día 6"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "emoji",
+                        "name": "large_orange_circle"
+                      },
+                      {
+                        "type": "text",
+                        "text": " Search | Genéricas: términos que gastan sin vender"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "$970.068 en 4 términos sin ventas"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "-"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "emoji",
+                        "name": "large_orange_circle"
+                      },
+                      {
+                        "type": "text",
+                        "text": " PMax se está quedando con las búsquedas de la marca"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "61% de sus conversiones son de marca; impresiones de Search marca -61% entre los primeros y los últimos 7 días"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "rich_text",
+                "elements": [
+                  {
+                    "type": "rich_text_section",
+                    "elements": [
+                      {
+                        "type": "text",
+                        "text": "-"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "color": "#B5B5AF",
+      "blocks": [
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": "*MEDIAS: TENER A LA VISTA*"
+            }
+          ]
+        },
+        {
+          "type": "section",
+          "text": {
+            "type": "mrkdwn",
+            "text": ":large_yellow_circle: *Datos: un reporte no cuadra con el diario*: Search | Genéricas\n:large_yellow_circle: *Search | Marca bajó su gasto desde el 12/11*: $15.869 a $7.339 por día\n:large_yellow_circle: *Ticket promedio real distinto al del plan*: $30.570 vs $35.000\n:large_yellow_circle: *Baja la tasa de conversión de todo el sitio*: 0,395% a 0,256% en 7 días"
+          }
+        }
+      ]
+    },
+    {
+      "color": "#DCDBD5",
+      "blocks": [
+        {
+          "type": "context",
+          "elements": [
+            {
+              "type": "mrkdwn",
+              "text": "1 alerta más en el reporte completo. La acción de cada alerta, el detalle y los gráficos están en el reporte."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

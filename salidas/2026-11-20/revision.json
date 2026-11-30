@@ -1,0 +1,376 @@
+{
+  "cliente": "Raíz Capilar",
+  "metricas": {
+    "fecha_corte": "2026-11-20",
+    "dias_mes": 30,
+    "dias_transcurridos": 20,
+    "dias_restantes": 10,
+    "pacing": {
+      "google": {
+        "presupuesto": 4400000,
+        "gastado": 3624914.0,
+        "esperado": 2933333.3333333335,
+        "desvio": 0.2357661363636363,
+        "pct_presupuesto": 0.8238440909090909,
+        "ritmo_diario_7d": 200476.42857142858,
+        "ritmo_plan": 146666.66666666666,
+        "restante": 775086.0,
+        "dias_hasta_agotar": 3.86622011137754,
+        "fecha_agota": "2026-11-24",
+        "proyeccion_cierre_sin_tocar": 5629678.285714285,
+        "sobregasto_sin_tocar": 1229678.2857142854,
+        "diario_permitido": 77508.6
+      },
+      "meta": {
+        "presupuesto": 3600000,
+        "gastado": 2885950.0,
+        "esperado": 2400000.0,
+        "desvio": 0.20247916666666677,
+        "pct_presupuesto": 0.8016527777777778,
+        "ritmo_diario_7d": 172468.0,
+        "ritmo_plan": 120000.0,
+        "restante": 714050.0,
+        "dias_hasta_agotar": 4.140188324790686,
+        "fecha_agota": "2026-11-25",
+        "proyeccion_cierre_sin_tocar": 4610630.0,
+        "sobregasto_sin_tocar": 1010630.0,
+        "diario_permitido": 71405.0
+      },
+      "total": {
+        "presupuesto": 8000000,
+        "gastado": 6510864.0,
+        "esperado": 5333333.333333333,
+        "desvio": 0.22078700000000007,
+        "pct_presupuesto": 0.813858,
+        "ritmo_diario_7d": 372944.4285714286,
+        "ritmo_plan": 266666.6666666667,
+        "restante": 1489136.0,
+        "dias_hasta_agotar": 3.992916600749786,
+        "fecha_agota": "2026-11-24",
+        "proyeccion_cierre_sin_tocar": 10240308.285714285,
+        "sobregasto_sin_tocar": 2240308.2857142854,
+        "diario_permitido": 148913.6
+      }
+    },
+    "reparto_evento": {
+      "evento": "Black Friday",
+      "inicio_evento": "2026-11-27",
+      "fin_evento": "2026-11-30",
+      "fuente": "Cámara de Comercio de Santiago: de las 00:00 del viernes 27/11 a las 23:59 del lunes 30/11, sin adelanto oficial",
+      "origen_peso": "sin datos",
+      "anio_anterior": null,
+      "dias_previos": 6,
+      "dias_evento": 4,
+      "peso_evento": null,
+      "diario_previo": null,
+      "diario_evento": null,
+      "total_previo": null,
+      "total_evento": null
+    },
+    "ventas": {
+      "ventas_ga4": 127.0,
+      "esperadas_a_hoy": 100.0,
+      "objetivo": 150,
+      "por_plataforma": {
+        "google": 71.0,
+        "meta": 56.0
+      },
+      "ventas_dia_mes": 6.35,
+      "ventas_dia_7d": 5.428571428571429,
+      "ventas_dia_inicio": 5.714285714285714,
+      "cpa_objetivo": 53333.333333333336,
+      "cpa_mes": 51266.64566929134,
+      "cpa_7d": 68700.28947368421,
+      "cpa_inicio": 47347.475,
+      "ingresos": 3882423.0,
+      "ticket_real": 30570.259842519685,
+      "ticket_plan": 35000,
+      "roas": 0.5962992008433904,
+      "ventas_faltantes": 23.0,
+      "cpa_maximo_para_objetivo": 64745.04347826087,
+      "proyecciones": {
+        "sin_tocar": {
+          "gasto": 10240308.285714285,
+          "ventas": 181.28571428571428,
+          "supuesto": "Se mantiene el ritmo de los últimos 7 días en gasto y ventas"
+        },
+        "presupuesto_cpa_7d": {
+          "gasto": 8000000,
+          "ventas": 148.67583297549885,
+          "supuesto": "Se respeta el presupuesto y el CPA sigue como en los últimos 7 días ($68.700)"
+        },
+        "presupuesto_cpa_mes": {
+          "gasto": 8000000,
+          "ventas": 156.04687795659686,
+          "supuesto": "Se respeta el presupuesto y el CPA vuelve al promedio del mes ($51.267)"
+        },
+        "presupuesto_cpa_inicio": {
+          "gasto": 8000000,
+          "ventas": 158.45122311168652,
+          "supuesto": "Se respeta el presupuesto y el CPA vuelve al de los primeros 7 días ($47.347)"
+        }
+      }
+    },
+    "fecha_revision": "2026-11-21"
+  },
+  "novedades": {
+    "nuevas": [
+      "Prospección | Broad: costo por venta muy sobre el objetivo",
+      "Baja la tasa de conversión de todo el sitio"
+    ],
+    "resueltas": [],
+    "comparado_con": "2026-11-19"
+  },
+  "alertas": [
+    {
+      "id": "pacing",
+      "nivel": "critica",
+      "titulo": "Pacing: gasto fuera de ritmo",
+      "corto": "el presupuesto se agota el 24/11",
+      "detalle": "Gastado $6.510.864 de $8.000.000 (81,4%) con el 66,7% del mes. Esperado a hoy: $5.333.333 (+22%). Al ritmo de los últimos 7 días ($372.944/día) el presupuesto se agota el 24/11, antes de Black Friday (27/11). Sin cambios, el mes cierra en $10.240.308 (+$2.240.308). Google: $3.624.914 de $4.400.000 (82,4%), +24% vs lo esperado; Meta: $2.885.950 de $3.600.000 (80,2%), +20% vs lo esperado.",
+      "accion": "Bajar a $148.914/día para cerrar en presupuesto. Para repartir ese saldo entre los días previos y Black Friday falta el año anterior: sin ese dato no se propone un reparto.",
+      "archivo": "google_ads_diario.csv, meta_ads_diario.csv",
+      "cifras": {
+        "google": 3624914,
+        "meta": 2885950,
+        "total": 6510864
+      },
+      "dias_activa": 8,
+      "mas_de": true
+    },
+    {
+      "id": "cambio_nivel_PMax | Catálogo",
+      "nivel": "critica",
+      "titulo": "PMax | Catálogo: más gasto desde el 09/11 sin más ventas en GA4",
+      "corto": "$723.444 de gasto extra y -1,5 ventas en GA4; lo que ganó lo perdió Search | Marca",
+      "detalle": "Gasto diario $59.553 antes del 09/11 y $119.840 desde entonces (+101%): la campaña gastó $723.444 más que a su nivel previo en 12 días. A nivel de Google (GA4 no separa campañas) el gasto subió $657.927 y las ventas GA4 pasaron de 3,62 a 3,50 por día (-1,5 ventas), sin ventas adicionales en GA4. Dentro de Google: PMax | Catálogo pasó de 1,62 a 2,33 ventas por día (+8,5 ventas; dato de la plataforma, que cuadra con GA4), a $85.111 por venta adicional; en el mismo período Search | Marca perdió 10,5.",
+      "accion": "Volver PMax | Catálogo a su nivel previo (~$59.553/día) salvo que GA4 muestre retorno. Revisar si le está quitando ventas a Search | Marca.",
+      "archivo": "google_ads_diario.csv, ga4_compras_por_fuente.csv",
+      "cifras": {
+        "fecha_quiebre": "2026-11-09",
+        "gasto_dia_antes": 59553,
+        "gasto_dia_despues": 119840,
+        "gasto_extra": 657927,
+        "gasto_extra_campana": 723444,
+        "ventas_extra_ga4": -1.5,
+        "ventas_propias_extra": 8.5,
+        "costo_venta_adicional_propia": 85111,
+        "ga4_minimo_campana": 28,
+        "reportadas_campana": 28,
+        "campana_que_cae": "Search | Marca",
+        "ventas_perdidas_otra": 10.5
+      },
+      "dias_activa": 8,
+      "mas_de": true
+    },
+    {
+      "id": "cuadre_meta",
+      "nivel": "critica",
+      "titulo": "Meta reporta más ventas que GA4",
+      "corto": "26 compras según la plataforma, 13 según GA4 (últimos 7 días)",
+      "detalle": "Últimos 7 días: 26 en plataforma vs 13 en GA4 (2,00x). Primeros 7 días: 1,00x. Desde el 12/11, la plataforma reporta más que GA4 todos los días. El exceso se concentra en Advantage+ | Shopping: reporta 36 compras desde el 12/11 y GA4 respalda al menos 15 (las 26 ventas GA4 de Meta menos las compras de las demás campañas). Todas sus cifras diarias desde esa fecha son pares y, contando la mitad (18), Meta vuelve a cuadrar con GA4: el patrón es el de una compra registrada dos veces. El 12/11 la plataforma reportó más compras (14) que las que GA4 registró ese día en TODO el sitio, sumando todas las fuentes (11). La comparación de un día puntual es indicativa (las plataformas fechan la compra el día del clic o la visualización); la prueba es la diferencia acumulada.",
+      "accion": "Decidir presupuesto con GA4, no con la plataforma. Revisar ventana de atribución, conversiones por visualización y si se cuentan clientes que ya compraban. En Advantage+ | Shopping, revisar primero si el evento de compra se registra dos veces (píxel y API de conversiones sin deduplicar, o evento duplicado).",
+      "archivo": "meta_ads_diario.csv, ga4_compras_por_fuente.csv",
+      "cifras": {
+        "plataforma_7d": 26,
+        "ga4_7d": 13,
+        "ratio_7d": 2.0,
+        "campana_foco": "Advantage+ | Shopping",
+        "foco_reportadas": 36,
+        "foco_ga4_minimo": 15,
+        "foco_doble_conteo": true
+      },
+      "dias_activa": 8,
+      "mas_de": true
+    },
+    {
+      "id": "cambio_nivel_Advantage+ | Shopping",
+      "nivel": "alta",
+      "titulo": "Advantage+ | Shopping: su gasto extra sí vendió, pero Prospección | Broad cayó y Meta no vende más en GA4",
+      "corto": "+9,3 ventas propias a $48.083 cada una; Prospección | Broad perdió 8,7",
+      "detalle": "Gasto diario $39.911 antes del 12/11 y $89.451 desde entonces (+124%): la campaña gastó $445.862 más que a su nivel previo en 9 días. A nivel de Meta (GA4 no separa campañas) el gasto subió $461.174 y las ventas GA4 pasaron de 2,73 a 2,89 por día (+1,5 ventas), costo por venta adicional $317.057. Dentro de Meta: Advantage+ | Shopping pasó de 0,64 a 1,67 ventas por día (+9,3 ventas; cota inferior: GA4 respalda al menos 15 de las 36 compras que reporta la campaña), a $48.083 por venta adicional; en el mismo período Prospección | Broad perdió 8,7.",
+      "accion": "No recortar Advantage+ | Shopping por el total de la plataforma: con la cota de GA4, su venta adicional cuesta $48.083. Revisar Prospección | Broad y financiar Advantage+ | Shopping con ese presupuesto, sin subir el total de Meta.",
+      "archivo": "meta_ads_diario.csv, ga4_compras_por_fuente.csv",
+      "cifras": {
+        "fecha_quiebre": "2026-11-12",
+        "gasto_dia_antes": 39911,
+        "gasto_dia_despues": 89451,
+        "gasto_extra": 461174,
+        "gasto_extra_campana": 445862,
+        "ventas_extra_ga4": 1.5,
+        "ventas_propias_extra": 9.3,
+        "costo_venta_adicional_propia": 48083,
+        "ga4_minimo_campana": 15,
+        "reportadas_campana": 36,
+        "campana_que_cae": "Prospección | Broad",
+        "ventas_perdidas_otra": 8.7
+      },
+      "dias_activa": 8,
+      "mas_de": true
+    },
+    {
+      "id": "campana_mayor_ga4_Advantage+ | Shopping",
+      "nivel": "alta",
+      "titulo": "Advantage+ | Shopping reporta más ventas que todo Meta en GA4",
+      "corto": "pasa en 6 días",
+      "detalle": "Ocurre en 6 días (campaña vs GA4 de toda la plataforma): 12/11 (12 vs 8), 14/11 (2 vs 1), 15/11 (8 vs 4), 16/11 (4 vs 1), 18/11 (2 vs 1), 20/11 (4 vs 3).",
+      "accion": "No usar las compras de esta campaña para decidir presupuesto hasta cuadrar la atribución.",
+      "archivo": "meta_ads_diario.csv, ga4_compras_por_fuente.csv",
+      "cifras": {},
+      "dias_activa": 6,
+      "mas_de": false
+    },
+    {
+      "id": "cpa",
+      "nivel": "alta",
+      "titulo": "Costo por venta (GA4) sobre el objetivo",
+      "corto": "$68.700 en 7 días vs $53.333",
+      "detalle": "Últimos 7 días: $68.700 por venta vs $53.333 objetivo (+29%). Mes: $51.267. Primeros 7 días: $47.347.",
+      "accion": "Mover presupuesto desde lo que no vende en GA4 hacia marca y retargeting.",
+      "archivo": "ga4_compras_por_fuente.csv",
+      "cifras": {},
+      "dias_activa": 3,
+      "mas_de": false
+    },
+    {
+      "id": "proyeccion",
+      "nivel": "alta",
+      "titulo": "Proyección de ventas al cierre (GA4)",
+      "corto": "149 a 158 ventas respetando el presupuesto (objetivo 150)",
+      "detalle": "Van 127 ventas pagadas (esperado a hoy 100, objetivo 150). Sin tocar nada: ~181 ventas gastando $10.240.308. Respetando presupuesto: entre ~149 y ~158 (con el CPA de los últimos 7 días: ~149). Faltan 23 ventas con $1.489.136: el costo por venta no puede superar $64.745.",
+      "accion": "Usar el rango respetando presupuesto como compromiso; no proyectar efecto de eventos sin datos del año anterior.",
+      "archivo": "ga4_compras_por_fuente.csv",
+      "cifras": {},
+      "dias_activa": 8,
+      "mas_de": true
+    },
+    {
+      "id": "cpa_campana_Search | Genéricas",
+      "nivel": "alta",
+      "titulo": "Search | Genéricas: costo por venta muy sobre el objetivo",
+      "corto": "$173.748 por venta en 7 días",
+      "detalle": "Últimos 7 días: $521.245 gastados, 3 conversiones, $173.748 por venta (3,3x el objetivo). La plataforma cuadra con GA4, el dato es confiable.",
+      "accion": "Bajar su presupuesto y revisar los términos de búsqueda que gastan sin vender.",
+      "archivo": "google_ads_diario.csv",
+      "cifras": {},
+      "dias_activa": 8,
+      "mas_de": true
+    },
+    {
+      "id": "cpa_campana_Prospección | Broad",
+      "nivel": "alta",
+      "titulo": "Prospección | Broad: costo por venta muy sobre el objetivo",
+      "corto": "$247.398 por venta en 7 días, dato de plataforma",
+      "detalle": "Últimos 7 días: $494.797 gastados, 2 conversiones, $247.398 por venta (4,6x el objetivo). Ojo: dato de plataforma, que en esta plataforma no cuadra con GA4.",
+      "accion": "Bajar su presupuesto hasta renovar creatividades o audiencia.",
+      "archivo": "meta_ads_diario.csv",
+      "cifras": {},
+      "dias_activa": 1,
+      "mas_de": false
+    },
+    {
+      "id": "fatiga_Prospección | Broad",
+      "nivel": "alta",
+      "titulo": "Prospección | Broad: audiencia saturada y anuncios desgastados",
+      "corto": "frecuencia 4,17, CTR 1,14% a 0,58%",
+      "detalle": "Frecuencia 1,70 el 01/11 y 4,17 el 20/11; alcance diario 7.818 a 3.133; CTR 1,14% a 0,58%; CPM $5.174 a $5.195.",
+      "accion": "Renovar creatividades y ampliar o cambiar la audiencia; bajar presupuesto hasta que el CTR se recupere.",
+      "archivo": "meta_ads_diario.csv",
+      "cifras": {},
+      "dias_activa": 6,
+      "mas_de": false
+    },
+    {
+      "id": "terminos_Search | Genéricas",
+      "nivel": "alta",
+      "titulo": "Search | Genéricas: términos que gastan sin vender",
+      "corto": "$970.068 en 4 términos sin ventas",
+      "detalle": "4 términos sin conversiones suman $970.068 (66% del gasto de la campaña en el período): \"shampoo\" $587.920; \"shampoo barato\" $220.470; \"shampoo para perros\" $88.188; \"como hacer shampoo casero\" $73.490.",
+      "accion": "Agregar como negativas; dejar solo términos con intención de compra en concordancia exacta o de frase.",
+      "archivo": "google_terminos_busqueda.csv",
+      "cifras": {},
+      "dias_activa": null
+    },
+    {
+      "id": "marca_en_pmax",
+      "nivel": "alta",
+      "titulo": "PMax se está quedando con las búsquedas de la marca",
+      "corto": "61% de sus conversiones son de marca; impresiones de Search marca -61% entre los primeros y los últimos 7 días",
+      "detalle": "25 de 41 conversiones de PMax (61%) y 2.510 de 3.555 clics de búsqueda vienen de categorías de marca. Search de marca: impresiones diarias 722 (primeros 7 días) a 284 (últimos 7), -61%; conversiones 12 a 4.",
+      "accion": "Excluir la marca en PMax (lista de exclusión de marca) y devolver presupuesto a Search de marca.",
+      "archivo": "google_pmax_terminos_insights.csv, google_ads_diario.csv",
+      "cifras": {},
+      "dias_activa": null
+    },
+    {
+      "id": "calidad_reportes_no_cuadran_Search | Genéricas",
+      "nivel": "media",
+      "titulo": "Datos: un reporte no cuadra con el diario",
+      "corto": "Search | Genéricas",
+      "detalle": "Search | Genéricas: impresiones: términos 156.154 vs diario 134.470 (+16,1%); clics: términos 4.515 vs diario 4.278 (+5,5%). Un reporte de términos no puede superar el total de la campaña.",
+      "accion": "Revisar el export antes de usar esas cifras; las conclusiones se apoyan solo en lo que cuadra.",
+      "archivo": "google_terminos_busqueda.csv",
+      "cifras": {},
+      "dias_activa": null
+    },
+    {
+      "id": "caida_gasto_Search | Marca",
+      "nivel": "media",
+      "titulo": "Search | Marca bajó su gasto desde el 12/11",
+      "corto": "$15.869 a $7.339 por día",
+      "detalle": "Gasto diario $15.869 antes del 12/11 y $7.339 desde entonces (-54%).",
+      "accion": "Si no fue una decisión, revisar presupuesto, pujas, anuncios rechazados o si otra campaña le está quitando impresiones.",
+      "archivo": "google_ads_diario.csv",
+      "cifras": {
+        "fecha_quiebre": "2026-11-12"
+      },
+      "dias_activa": 8,
+      "mas_de": true
+    },
+    {
+      "id": "ticket",
+      "nivel": "media",
+      "titulo": "Ticket promedio real distinto al del plan",
+      "corto": "$30.570 vs $35.000",
+      "detalle": "GA4 (medios pagados): $30.570 vs $35.000 del plan (-13%). Con 150 ventas se llegaría a $4.585.539 y no a $5.250.000. ROAS GA4: 0,60.",
+      "accion": "Informar al cliente; revisar si conviene empujar packs o productos de mayor valor.",
+      "archivo": "ga4_compras_por_fuente.csv",
+      "cifras": {},
+      "dias_activa": 8,
+      "mas_de": true
+    },
+    {
+      "id": "demanda",
+      "nivel": "media",
+      "titulo": "Baja la tasa de conversión de todo el sitio",
+      "corto": "0,395% a 0,256% en 7 días",
+      "detalle": "Tasa de conversión del sitio: 0,395% (7 días previos) a 0,256% (últimos 7), -35%. Fuentes sin pauta: 0,123% a 0,074%, con sesiones estables (1.735 y 1.741 por día). Muestra chica (9 compras sin pauta en 7 días): es una señal, no una prueba. Faltan 7 días para Black Friday: es consistente con clientes esperando el evento, pero es una hipótesis. Se confirma o se descarta con la misma semana del año anterior.",
+      "accion": "No empujar gasto de captación en días de baja demanda; guardar presupuesto para el evento y alimentar audiencias de retargeting.",
+      "archivo": "ga4_compras_por_fuente.csv",
+      "cifras": {},
+      "dias_activa": 1,
+      "mas_de": false
+    },
+    {
+      "id": "anio_anterior",
+      "nivel": "media",
+      "titulo": "Falta el año anterior para estimar Black Friday",
+      "corto": "Black Friday del 27/11 al 30/11; el año anterior fue del 28/11 al 01/12",
+      "detalle": "Black Friday: del 27/11 al 30/11 (Cámara de Comercio de Santiago: de las 00:00 del viernes 27/11 a las 23:59 del lunes 30/11, sin adelanto oficial). El mismo evento del año anterior fue del 28/11/2025 al 01/12/2025: otras fechas de calendario, mismos días de la semana. Sin esos datos no se sabe cuánto suben las ventas de esta tienda en el evento, qué día parte el alza (si hay adelanto) ni si la baja de los días previos se repite cada año. Por eso no se proyecta el efecto del evento ni se propone un reparto del saldo entre los días previos y el evento.",
+      "accion": "Exportar de GA4 las compras por día y fuente del 07/11/2025 al 03/12/2025 y guardarlas como ga4_compras_por_fuente_anio_anterior.csv. Con ese archivo el sistema calcula el alza, el día en que parte y el reparto del saldo. Confirmar con el cliente si la tienda tendrá oferta y desde qué día.",
+      "archivo": "ga4_compras_por_fuente_anio_anterior.csv",
+      "cifras": {
+        "evento_anio_anterior": [
+          "2025-11-28",
+          "2025-12-01"
+        ],
+        "pedir": [
+          "2025-11-07",
+          "2025-12-03"
+        ]
+      },
+      "dias_activa": 8,
+      "mas_de": true
+    }
+  ]
+}

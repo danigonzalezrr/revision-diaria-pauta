@@ -1,0 +1,61 @@
+fecha,campaña,tipo,impresiones,clics,costo_clp,conversiones_compra,valor_conversion_clp
+2026-11-01,Search | Marca,Search,658,147,17359,0,0
+2026-11-01,Search | Genéricas,Search,7174,216,73856,0,0
+2026-11-01,PMax | Catálogo,Performance Max,21547,219,56652,0,0
+2026-11-02,Search | Marca,Search,773,159,17026,1,37598
+2026-11-02,Search | Genéricas,Search,7702,231,75734,1,28419
+2026-11-02,PMax | Catálogo,Performance Max,18488,217,56856,2,64560
+2026-11-03,Search | Marca,Search,768,156,16446,3,113642
+2026-11-03,Search | Genéricas,Search,6389,199,69126,0,0
+2026-11-03,PMax | Catálogo,Performance Max,19886,204,56980,2,60584
+2026-11-04,Search | Marca,Search,785,162,17471,3,103774
+2026-11-04,Search | Genéricas,Search,7364,225,71671,0,0
+2026-11-04,PMax | Catálogo,Performance Max,22497,246,60029,0,0
+2026-11-05,Search | Marca,Search,680,149,16669,3,101677
+2026-11-05,Search | Genéricas,Search,6263,191,68887,0,0
+2026-11-05,PMax | Catálogo,Performance Max,20203,235,61435,1,30725
+2026-11-06,Search | Marca,Search,677,146,17340,1,37959
+2026-11-06,Search | Genéricas,Search,7365,219,73371,0,0
+2026-11-06,PMax | Catálogo,Performance Max,21376,243,65696,1,28409
+2026-11-07,Search | Marca,Search,713,160,16534,1,37885
+2026-11-07,Search | Genéricas,Search,6445,216,68689,0,0
+2026-11-07,PMax | Catálogo,Performance Max,22266,236,61583,4,124511
+2026-11-08,Search | Marca,Search,671,143,14857,3,113349
+2026-11-08,Search | Genéricas,Search,6773,220,75334,1,28465
+2026-11-08,PMax | Catálogo,Performance Max,18671,216,57194,3,90118
+2026-11-09,Search | Marca,Search,627,125,14355,2,76128
+2026-11-09,Search | Genéricas,Search,7504,225,79170,0,0
+2026-11-09,PMax | Catálogo,Performance Max,37330,440,123030,2,58063
+2026-11-10,Search | Marca,Search,588,132,13958,4,149307
+2026-11-10,Search | Genéricas,Search,7152,223,78689,0,0
+2026-11-10,PMax | Catálogo,Performance Max,49348,532,128398,2,55792
+2026-11-11,Search | Marca,Search,611,119,12542,2,77643
+2026-11-11,Search | Genéricas,Search,6404,215,76308,0,0
+2026-11-11,PMax | Catálogo,Performance Max,38861,423,112132,1,28586
+2026-11-12,Search | Marca,Search,484,95,9996,0,0
+2026-11-12,Search | Genéricas,Search,5941,191,68797,0,0
+2026-11-12,PMax | Catálogo,Performance Max,51765,528,127452,1,30027
+2026-11-13,Search | Marca,Search,405,79,8812,0,0
+2026-11-13,Search | Genéricas,Search,5667,193,68924,0,0
+2026-11-13,PMax | Catálogo,Performance Max,40677,416,112221,3,87702
+2026-11-14,Search | Marca,Search,345,77,8432,1,34073
+2026-11-14,Search | Genéricas,Search,5739,192,68040,0,0
+2026-11-14,PMax | Catálogo,Performance Max,44356,490,121380,2,57587
+2026-11-15,Search | Marca,Search,255,58,6365,1,38352
+2026-11-15,Search | Genéricas,Search,6826,213,76038,0,0
+2026-11-15,PMax | Catálogo,Performance Max,45355,471,126261,2,56316
+2026-11-16,Search | Marca,Search,242,53,6212,1,37036
+2026-11-16,Search | Genéricas,Search,6704,215,77337,1,25744
+2026-11-16,PMax | Catálogo,Performance Max,43902,492,121881,4,117569
+2026-11-17,Search | Marca,Search,335,65,6737,0,0
+2026-11-17,Search | Genéricas,Search,6711,231,76979,0,0
+2026-11-17,PMax | Catálogo,Performance Max,50845,532,128213,3,96306
+2026-11-18,Search | Marca,Search,282,55,6112,0,0
+2026-11-18,Search | Genéricas,Search,6889,238,79052,0,0
+2026-11-18,PMax | Catálogo,Performance Max,38293,418,115739,2,58508
+2026-11-19,Search | Marca,Search,269,60,6946,1,36726
+2026-11-19,Search | Genéricas,Search,6882,216,74550,1,27264
+2026-11-19,PMax | Catálogo,Performance Max,38791,453,109636,4,120825
+2026-11-20,Search | Marca,Search,263,57,6438,0,0
+2026-11-20,Search | Genéricas,Search,6576,209,69249,1,28340
+2026-11-20,PMax | Catálogo,Performance Max,35562,413,111738,2,57959

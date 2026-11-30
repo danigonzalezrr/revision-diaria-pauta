@@ -1,0 +1,76 @@
+RAÍZ CAPILAR: REVISIÓN DIARIA DEL SÁBADO 21/11/2026
+
+  Datos al 20/11 (día 20 de 30). Ventas según GA4. 3 críticas, 9 altas.
+
+------------------------------------------------------------
+
+127 de 150  Ventas pagadas (GA4)  Esperadas a hoy: 100
+81,4%  Gasto del mes  $6.510.864 de $8.000.000, con 66,7% del mes
+$68.700  Costo por venta, últimos 7 días  Objetivo $53.333; mes $51.267
+149 a 158  Ventas al cierre, respetando presupuesto  Sin cambios: 181 ventas y $10.240.308
+
+  :new: Nuevas desde la revisión con datos al 19/11 (2): Prospección | Broad: costo por venta muy sobre el objetivo; Baja la tasa de conversión de todo el sitio
+
+------------------------------------------------------------
+
+Qué hay que hacer
+:red_circle: 3 críticas      :large_orange_circle: 9 altas      :large_yellow_circle: 5 medias      :new: 2 nuevas hoy
+
+  CRÍTICAS: ACTUAR HOY
+
+------------------------------------------------------------
+
+  :red_circle: CRÍTICA   HACE MÁS DE 7 DÍAS
+
+Pacing: gasto fuera de ritmo
+
+El presupuesto se agota el 24/11
+
+Qué hacer: Bajar a $148.914/día para cerrar en presupuesto. Para repartir ese saldo entre los días previos y Black Friday falta el año anterior: sin ese dato no se propone un reparto.
+
+------------------------------------------------------------
+
+  :red_circle: CRÍTICA   HACE MÁS DE 7 DÍAS
+
+PMax | Catálogo: más gasto desde el 09/11 sin más ventas en GA4
+
+$723.444 de gasto extra y -1,5 ventas en GA4; lo que ganó lo perdió Search | Marca
+
+Qué hacer: Volver PMax | Catálogo a su nivel previo (~$59.553/día) salvo que GA4 muestre retorno. Revisar si le está quitando ventas a Search | Marca.
+
+------------------------------------------------------------
+
+  :red_circle: CRÍTICA   HACE MÁS DE 7 DÍAS
+
+Meta reporta más ventas que GA4
+
+26 compras según la plataforma, 13 según GA4 (últimos 7 días)
+
+Qué hacer: Decidir presupuesto con GA4, no con la plataforma. Revisar ventana de atribución, conversiones por visualización y si se cuentan clientes que ya compraban. En Advantage+ | Shopping, revisar primero si el evento de compra se registra dos veces (píxel y API de conversiones sin deduplicar, o evento duplicado).
+
+------------------------------------------------------------
+
+  ALTAS: RESOLVER ESTA SEMANA
+
+Alerta | Dato | Desde
+:large_orange_circle: Advantage+ | Shopping: su gasto extra sí vendió, pero Prospección | Broad cayó y Meta no vende más en GA4 | +9,3 ventas propias a $48.083 cada una; Prospección | Broad perdió 8,7 | hace más de 7 días
+:large_orange_circle: Advantage+ | Shopping reporta más ventas que todo Meta en GA4 | pasa en 6 días | día 6
+:large_orange_circle: Costo por venta (GA4) sobre el objetivo | $68.700 en 7 días vs $53.333 | día 3
+:large_orange_circle: Search | Genéricas: costo por venta muy sobre el objetivo | $173.748 por venta en 7 días | hace más de 7 días
+:large_orange_circle: Prospección | Broad: costo por venta muy sobre el objetivo | $247.398 por venta en 7 días, dato de plataforma | nueva hoy
+:large_orange_circle: Prospección | Broad: audiencia saturada y anuncios desgastados | frecuencia 4,17, CTR 1,14% a 0,58% | día 6
+:large_orange_circle: Search | Genéricas: términos que gastan sin vender | $970.068 en 4 términos sin ventas | -
+:large_orange_circle: PMax se está quedando con las búsquedas de la marca | 61% de sus conversiones son de marca; impresiones de Search marca -61% entre los primeros y los últimos 7 días | -
+
+------------------------------------------------------------
+
+  MEDIAS: TENER A LA VISTA
+
+:large_yellow_circle: Datos: un reporte no cuadra con el diario: Search | Genéricas
+:large_yellow_circle: Search | Marca bajó su gasto desde el 12/11: $15.869 a $7.339 por día
+:large_yellow_circle: Ticket promedio real distinto al del plan: $30.570 vs $35.000
+:large_yellow_circle: Baja la tasa de conversión de todo el sitio: 0,395% a 0,256% en 7 días
+
+------------------------------------------------------------
+
+  1 alerta más en el reporte completo. La acción de cada alerta, el detalle y los gráficos están en el reporte.

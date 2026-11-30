@@ -1,0 +1,75 @@
+name: Revisión diaria de pauta
+
+on:
+  schedule:
+    - cron: "23 11 * * *"   # 08:23 en Chile con UTC-3 (07:23 con UTC-4), todos los días
+  workflow_dispatch:
+    inputs:
+      hasta:
+        description: "Fecha de corte AAAA-MM-DD para simular un día pasado (vacío = último día con datos)"
+        required: false
+
+permissions:
+  contents: write   # para guardar el historial de revisiones en el repositorio
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    env:
+      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      REPORTE_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      CONFIG: config/raiz_capilar.yaml
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Tests (si un cálculo cambió, no se envía ninguna cifra)
+        run: pytest -q
+
+      # Aquí va el paso que deja los exports del día en datos/<cliente>/
+      # (API de Google Ads, Meta, GA4 o BigQuery). Este repositorio no se conecta a cuentas reales.
+
+      - name: Revisar y avisar por Slack
+        id: revision
+        run: |
+          ARGS="--config $CONFIG --enviar --hoy $(TZ=America/Santiago date +%F)"
+          if [ -n "${{ github.event.inputs.hasta }}" ]; then ARGS="--config $CONFIG --enviar --hasta ${{ github.event.inputs.hasta }}"; fi
+          set +e
+          python revisar.py $ARGS --silencioso
+          CODIGO=$?
+          echo "codigo=$CODIGO" >> "$GITHUB_OUTPUT"
+          # 0 = sin críticas, 1 = con críticas (ambos son revisiones correctas). 2 = la revisión no corrió (ya avisó por Slack).
+          if [ $CODIGO -ge 2 ]; then exit 1; fi
+
+      - name: Mostrar el reporte en la página de la ejecución
+        if: always()
+        run: |
+          ULTIMA=$(ls -d salidas/20* 2>/dev/null | sort | tail -1)
+          if [ -n "$ULTIMA" ] && [ "${{ steps.revision.outputs.codigo }}" != "2" ]; then cat "$ULTIMA/revision.md" >> "$GITHUB_STEP_SUMMARY"; else echo "La revisión no pudo correr. Ver el aviso en Slack y el registro de esta ejecución." >> "$GITHUB_STEP_SUMMARY"; fi
+
+      - name: Guardar el historial de revisiones
+        if: always()
+        run: |
+          git config user.name "revision-diaria"
+          git config user.email "revision-diaria@users.noreply.github.com"
+          git add salidas
+          git diff --cached --quiet || git commit -m "Revisión diaria $(TZ=America/Santiago date +%F)"
+          git push || echo "No se pudo guardar el historial (permisos del repositorio)"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: revision
+          path: salidas/
+
+      - name: Aviso de respaldo si el flujo falla por cualquier otro motivo (tests, instalación, carga de datos)
+        if: failure() && steps.revision.outputs.codigo != '2'
+        run: |
+          if [ -n "$SLACK_WEBHOOK_URL" ]; then
+            curl -sS -X POST -H 'Content-type: application/json' \
+              --data "{\"text\":\":x: Revisión diaria de pauta: el flujo programado falló antes de terminar y hoy no hay revisión. Detalle: $REPORTE_URL\"}" \
+              "$SLACK_WEBHOOK_URL"
+          fi
