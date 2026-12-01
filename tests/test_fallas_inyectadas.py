@@ -125,9 +125,13 @@ def test_fuente_de_pago_nueva_en_ga4(tmp_path):
     def f(df):
         x = df[df.fuente_medio == "facebook / paid"].copy(); x["fuente_medio"] = "instagram / paid"; x["compras"] = 1
         return pd.concat([df, x])
-    _, ids = correr(tmp_path, {A: f})
+    r, ids = correr(tmp_path, {A: f})
     a = con(ids, "calidad_fuente_de_pago_sin_clasificar", "alta")
     assert "instagram / paid" in a["detalle"]
+    # El aviso de datos, arriba del mensaje de Slack, nombra la fuente: es lo primero que se lee
+    from revision.salidas import slack, slack_texto
+    arriba = slack_texto(slack(r["config"], r["metricas"], r["alertas"], r["novedades"])).split("Qué hay que hacer")[0]
+    assert "instagram / paid" in arriba
 
 
 def test_fuente_configurada_que_ga4_no_trae(tmp_path):

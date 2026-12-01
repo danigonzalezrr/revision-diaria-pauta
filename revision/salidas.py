@@ -183,7 +183,7 @@ def slack(config, m, alertas, novedades=None, max_alertas=12, url_reporte=None) 
     resumen_b = []
     datos_malos = [a for a in alertas if a["id"].startswith("calidad_") and a["nivel"] in ("critica", "alta")]
     if datos_malos:
-        resumen_b.append({"type": "section", "text": {"type": "mrkdwn", "text": ":warning: *Antes de leer las cifras: hay problemas en los datos de hoy* (" + "; ".join(a["titulo"].replace("Datos: ", "") for a in datos_malos) + "). El detalle está en las alertas."}})
+        resumen_b.append({"type": "section", "text": {"type": "mrkdwn", "text": ":warning: *Antes de leer las cifras: hay problemas en los datos de hoy* (" + "; ".join(a["titulo"].replace("Datos: ", "") + (f": {a['corto']}" if a.get("corto") and a["corto"] != a.get("archivo") else "") for a in datos_malos) + "). El detalle está en las alertas."}})
     resumen_b.append(_tabla_kpis(m))
     nov = _texto_novedades(novedades)
     if nov:
