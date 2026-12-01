@@ -11,13 +11,23 @@ on:
 
 permissions:
   contents: write   # para guardar el historial de revisiones en el repositorio
+  pages: write      # para publicar el reporte visual en GitHub Pages
+  id-token: write   # lo exige la publicación en GitHub Pages
+
+concurrency:
+  group: revision-diaria
+  cancel-in-progress: false
 
 jobs:
   revisar:
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
     env:
       SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
-      REPORTE_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      HASTA: ${{ github.event.inputs.hasta }}
       CONFIG: config/raiz_capilar.yaml
     steps:
       - uses: actions/checkout@v4
@@ -32,16 +42,51 @@ jobs:
       # Aquí va el paso que deja los exports del día en datos/<cliente>/
       # (API de Google Ads, Meta, GA4 o BigQuery). Este repositorio no se conecta a cuentas reales.
 
-      - name: Revisar y avisar por Slack
+      - name: Revisar (genera el reporte; todavía no avisa)
         id: revision
         run: |
-          ARGS="--config $CONFIG --enviar --hoy $(TZ=America/Santiago date +%F)"
-          if [ -n "${{ github.event.inputs.hasta }}" ]; then ARGS="--config $CONFIG --enviar --hasta ${{ github.event.inputs.hasta }}"; fi
+          ARGS="--config $CONFIG --hoy $(TZ=America/Santiago date +%F)"
+          if [ -n "$HASTA" ]; then ARGS="--config $CONFIG --hasta $HASTA"; fi
+          echo "args=$ARGS" >> "$GITHUB_OUTPUT"
           set +e
           python revisar.py $ARGS --silencioso
+          echo "codigo=$?" >> "$GITHUB_OUTPUT"
+          echo "carpeta=$(ls -d salidas/20* 2>/dev/null | sort | tail -1)" >> "$GITHUB_OUTPUT"
+
+      - name: Preparar el sitio del reporte
+        if: steps.revision.outputs.codigo != '2'
+        env:
+          CARPETA: ${{ steps.revision.outputs.carpeta }}
+        run: |
+          mkdir -p sitio && cp -R salidas/. sitio/
+          ULTIMA=$(basename "$CARPETA")
+          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s/reporte.html"><title>Revisión diaria</title><a href="%s/reporte.html">Último reporte</a>\n' "$ULTIMA" "$ULTIMA" > sitio/index.html
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.revision.outputs.codigo != '2'
+        with:
+          path: sitio
+
+      - name: Publicar el reporte en GitHub Pages
+        id: publicar
+        if: steps.revision.outputs.codigo != '2'
+        uses: actions/deploy-pages@v4
+
+      - name: Avisar por Slack (con el botón al reporte publicado)
+        id: aviso
+        if: ${{ !cancelled() && steps.revision.outcome == 'success' }}
+        env:
+          ARGS: ${{ steps.revision.outputs.args }}
+          PAGINA: ${{ steps.publicar.outputs.page_url }}
+          CARPETA: ${{ steps.revision.outputs.carpeta }}
+        run: |
+          # Si el reporte se publicó, el botón abre el reporte; si no, la página de esta ejecución
+          if [ -n "$PAGINA" ] && [ -n "$CARPETA" ]; then export REPORTE_URL="${PAGINA%/}/$(basename "$CARPETA")/reporte.html"; else export REPORTE_URL="$RUN_URL"; fi
+          set +e
+          python revisar.py $ARGS --enviar --silencioso
           CODIGO=$?
           echo "codigo=$CODIGO" >> "$GITHUB_OUTPUT"
-          # 0 = sin críticas, 1 = con críticas (ambos son revisiones correctas). 2 = la revisión no corrió (ya avisó por Slack).
+          # 0 = sin críticas, 1 = con críticas (ambos son revisiones correctas). 2 = la revisión no corrió (ya avisó por Slack) o Slack no respondió.
           if [ $CODIGO -ge 2 ]; then exit 1; fi
 
       - name: Mostrar el reporte en la página de la ejecución
@@ -66,10 +111,10 @@ jobs:
           path: salidas/
 
       - name: Aviso de respaldo si el flujo falla por cualquier otro motivo (tests, instalación, carga de datos)
-        if: failure() && steps.revision.outputs.codigo != '2'
+        if: failure() && steps.aviso.outcome != 'success' && steps.aviso.outputs.codigo != '2'
         run: |
           if [ -n "$SLACK_WEBHOOK_URL" ]; then
             curl -sS -X POST -H 'Content-type: application/json' \
-              --data "{\"text\":\":x: Revisión diaria de pauta: el flujo programado falló antes de terminar y hoy no hay revisión. Detalle: $REPORTE_URL\"}" \
+              --data "{\"text\":\":x: Revisión diaria de pauta: el flujo programado falló antes de terminar y hoy no hay revisión. Detalle: $RUN_URL\"}" \
               "$SLACK_WEBHOOK_URL"
           fi
