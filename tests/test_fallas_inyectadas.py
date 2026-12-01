@@ -82,6 +82,9 @@ def test_datos_atrasados_respecto_de_hoy(tmp_path):
     r, _ = correr(tmp_path / "c", hoy="2026-11-25")
     titulo = slack(r["config"], r["metricas"], r["alertas"])["blocks"][0]["text"]["text"]
     assert "25/11/2026" in titulo   # el mensaje lleva la fecha real de la revisión, no la del último dato
+    from revision.salidas import _todos_los_bloques
+    grandes = [b["text"]["text"] for b in _todos_los_bloques(slack(r["config"], r["metricas"], r["alertas"])) if b["type"] == "header"]
+    assert "Todos" not in grandes   # "todos" es el archivo por defecto, no un dato: no va como cifra destacada
     _, ids = correr(tmp_path / "b", hoy="2026-11-21")
     assert not [k for k in ids if k.startswith("calidad_datos_atrasados")]   # al día: sin alerta
 

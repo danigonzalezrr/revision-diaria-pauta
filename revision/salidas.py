@@ -144,6 +144,12 @@ def _tabla_kpis(m) -> dict:
     return {"type": "table", "column_settings": [{"is_wrapped": True}, {"is_wrapped": True}], "rows": [k[:2], k[2:]]}
 
 
+def _dato(a) -> str:
+    """Dato corto de la alerta; vacío si solo repite el archivo (por ejemplo "todos" en los datos atrasados)."""
+    corto = (a.get("corto") or "").strip()
+    return "" if corto == a.get("archivo") else corto
+
+
 def _rotulo(texto: str) -> dict:
     """Etiqueta de grupo chica y gris, como las del reporte visual (sin código: Slack lo pinta en rojo)."""
     return {"type": "context", "elements": [{"type": "mrkdwn", "text": f"*{texto.upper()}*"}]}
@@ -161,7 +167,7 @@ def _tabla_alertas(alertas) -> dict:
     """Alertas de un mismo nivel en una tabla de Slack: alerta, dato clave y desde cuándo (el nivel lo dice el rótulo)."""
     filas = [[_celda(t, negrita=True) for t in ("Alerta", "Dato", "Desde")]]
     for a in alertas:
-        filas.append([_celda(a["titulo"], emoji=ICONO[a["nivel"]].strip(":")), _celda(a.get("corto") or ""), _celda(_edad(a).strip(" ()"))])
+        filas.append([_celda(a["titulo"], emoji=ICONO[a["nivel"]].strip(":")), _celda(_dato(a)), _celda(_edad(a).strip(" ()"))])
     # Slack rechaza null en column_settings aunque su documentación lo admite (probado con el webhook real el 30/11/2026)
     return {"type": "table", "column_settings": [{"is_wrapped": True}, {"is_wrapped": True}, {"align": "left"}], "rows": filas}
 
@@ -183,7 +189,7 @@ def slack(config, m, alertas, novedades=None, max_alertas=12, url_reporte=None) 
     resumen_b = []
     datos_malos = [a for a in alertas if a["id"].startswith("calidad_") and a["nivel"] in ("critica", "alta")]
     if datos_malos:
-        resumen_b.append({"type": "section", "text": {"type": "mrkdwn", "text": ":warning: *Antes de leer las cifras: hay problemas en los datos de hoy* (" + "; ".join(a["titulo"].replace("Datos: ", "") + (f": {a['corto']}" if a.get("corto") and a["corto"] != a.get("archivo") else "") for a in datos_malos) + "). El detalle está en las alertas."}})
+        resumen_b.append({"type": "section", "text": {"type": "mrkdwn", "text": ":warning: *Antes de leer las cifras: hay problemas en los datos de hoy* (" + "; ".join(a["titulo"].replace("Datos: ", "") + (f": {_dato(a)}" if _dato(a) else "") for a in datos_malos) + "). El detalle está en las alertas."}})
     resumen_b.append(_tabla_kpis(m))
     nov = _texto_novedades(novedades)
     if nov:
@@ -204,7 +210,7 @@ def slack(config, m, alertas, novedades=None, max_alertas=12, url_reporte=None) 
         edad = _edad(a).strip(" ()")
         b = [{"type": "context", "elements": [{"type": "mrkdwn", "text": f"{ICONO['critica']} *CRÍTICA*" + (f"   {edad.upper()}" if edad else "")}]},
              {"type": "section", "text": {"type": "mrkdwn", "text": f"*{a['titulo']}*"[:2990]}}]
-        dato = (a.get("corto") or "").strip()
+        dato = _dato(a)
         if dato:
             b.append({"type": "header", "text": {"type": "plain_text", "text": f"{dato[:1].upper()}{dato[1:]}"[:150]}})
         b.append({"type": "section", "text": {"type": "mrkdwn", "text": f">*Qué hacer:* {a['accion']}"[:2990]}})
@@ -218,7 +224,7 @@ def slack(config, m, alertas, novedades=None, max_alertas=12, url_reporte=None) 
         tarjetas.append((COLOR_SLACK["alta"], [_rotulo("Altas: resolver esta semana"), _tabla_alertas(altas_l)]))
     if medias_l:
         tarjetas.append((COLOR_SLACK["media"], [_rotulo("Medias: tener a la vista"), {"type": "section", "text": {"type": "mrkdwn", "text": "\n".join(
-            f"{ICONO['media']} *{a['titulo']}*" + (f": {a['corto']}" if a.get("corto") else "") for a in medias_l)[:2990]}}]))
+            f"{ICONO['media']} *{a['titulo']}*" + (f": {_dato(a)}" if _dato(a) else "") for a in medias_l)[:2990]}}]))
     resto = len(otras) - len(mostradas)
     pie = (f"{resto} {'alerta' if resto == 1 else 'alertas'} más en el reporte completo. " if resto > 0 else "") + "La acción de cada alerta, el detalle y los gráficos están en el reporte."
     cierre = [{"type": "actions", "elements": [{"type": "button", "text": {"type": "plain_text", "text": "Ver detalle y cifras"}, "url": url_reporte}]}] if url_reporte else []
