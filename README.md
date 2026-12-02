@@ -24,7 +24,7 @@ pytest -q                                                                # 53 te
 | GA4 | Fuente oficial de ventas. Todo lo que dice una plataforma se cuadra contra GA4 antes de creerlo | Igual; además se vigila que GA4 siga midiendo (UTM, evento de compra, fuentes) |
 | `config/<cliente>.yaml` | Presupuesto, objetivo, fuentes pagadas, eventos, umbrales y cambios planificados | Vive en git: cada cambio queda con autor y fecha |
 | `revisar.py` + `revision/` | Motor: controles de datos, métricas, reglas y salidas | Los tests corren antes de cada envío; si un cálculo cambió, no se envía ninguna cifra |
-| GitHub Actions | Ejecuta la revisión todos los días a las 08:23 y guarda el historial | Si el flujo falla por cualquier motivo, un paso de respaldo avisa por Slack |
+| GitHub Actions | Ejecuta la revisión todos los días a las 09:00 y guarda el historial | Si el flujo falla por cualquier motivo, un paso de respaldo avisa por Slack |
 | Slack | Notificación diaria (siempre llega, también cuando no hay alertas) | Si Slack no responde, la ejecución queda marcada como fallida en GitHub |
 | `reporte.html`, `revision.md` | Visualización: indicadores, gráficos, tablas y todas las alertas | Se generan en cada corrida y quedan guardados por fecha |
 | Claude (`skill/`) | Redacta correos y resúmenes a partir de `revision.json` y responde preguntas | No calcula: si una cifra no está en el JSON, la pide |

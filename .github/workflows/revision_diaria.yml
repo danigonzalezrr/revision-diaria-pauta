@@ -2,7 +2,7 @@ name: Revisión diaria de pauta
 
 on:
   schedule:
-    - cron: "23 11 * * *"   # 08:23 en Chile con UTC-3 (07:23 con UTC-4), todos los días. GitHub puede atrasar o saltarse ejecuciones programadas.
+    - cron: "0 12 * * *"    # 09:00 en Chile con UTC-3 (08:00 con UTC-4, desde abril), todos los días. GitHub usa siempre UTC. GitHub puede atrasar o saltarse ejecuciones programadas.
   workflow_dispatch:
     inputs:
       hasta:
