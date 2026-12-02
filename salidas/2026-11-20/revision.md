@@ -1,6 +1,6 @@
 # Revisión diaria Raíz Capilar
 
-Revisión del sábado 21/11/2026 con datos al 20/11/2026 (día 20 de 30). Fuente oficial de ventas: GA4.
+Revisión del miércoles 02/12/2026 con datos al 20/11/2026 (día 20 de 30). Fuente oficial de ventas: GA4.
 
 ## Resumen
 
@@ -32,7 +32,15 @@ Black Friday cae en 4 de los días que quedan. No se propone un reparto del rest
 | Presupuesto, CPA del mes | $8.000.000 | 156 | Se respeta el presupuesto y el CPA vuelve al promedio del mes ($51.267) |
 | Presupuesto, CPA primeros 7 días | $8.000.000 | 158 | Se respeta el presupuesto y el CPA vuelve al de los primeros 7 días ($47.347) |
 
-## Alertas (17)
+## Alertas (18)
+
+### [Crítica] Datos: los datos no están al día
+
+El último día con datos es el 20/11 y se esperaba hasta el 30/11 (10 días de atraso). Todo lo que sigue describe la situación a esa fecha, no la de hoy.
+
+**Acción:** Revisar por qué no llegó el export de ayer antes de tomar decisiones con este mensaje.
+
+_Archivo: todos_
 
 ### [Crítica] Pacing: gasto fuera de ritmo (hace más de 7 días)
 
