@@ -1,11 +1,11 @@
 {
-  "text": ":rotating_light: Raíz Capilar: revisión diaria del miércoles 02/12/2026: 4 alertas críticas y 9 altas.",
+  "text": ":rotating_light: Raíz Capilar: revisión diaria del sábado 21/11/2026: 3 alertas críticas y 9 altas.",
   "blocks": [
     {
       "type": "header",
       "text": {
         "type": "plain_text",
-        "text": "Raíz Capilar: revisión diaria del miércoles 02/12/2026"
+        "text": "Raíz Capilar: revisión diaria del sábado 21/11/2026"
       }
     },
     {
@@ -13,7 +13,7 @@
       "elements": [
         {
           "type": "mrkdwn",
-          "text": "Datos al 20/11 (día 20 de 30). Ventas según GA4. *4 críticas, 9 altas.*"
+          "text": "Datos al 20/11 (día 20 de 30). Ventas según GA4. *3 críticas, 9 altas.*"
         }
       ]
     }
@@ -22,13 +22,6 @@
     {
       "color": "#CCFF3D",
       "blocks": [
-        {
-          "type": "section",
-          "text": {
-            "type": "mrkdwn",
-            "text": ":warning: *Antes de leer las cifras: hay problemas en los datos de hoy* (los datos no están al día). El detalle está en las alertas."
-          }
-        },
         {
           "type": "table",
           "column_settings": [
@@ -176,7 +169,7 @@
           "type": "section",
           "text": {
             "type": "mrkdwn",
-            "text": "*Qué hay que hacer*\n:red_circle: *4* críticas      :large_orange_circle: *9* altas      :large_yellow_circle: *5* medias      :new: *2* nuevas hoy"
+            "text": "*Qué hay que hacer*\n:red_circle: *3* críticas      :large_orange_circle: *9* altas      :large_yellow_circle: *5* medias      :new: *2* nuevas hoy"
           }
         },
         {
@@ -187,34 +180,6 @@
               "text": "*CRÍTICAS: ACTUAR HOY*"
             }
           ]
-        }
-      ]
-    },
-    {
-      "color": "#E5401C",
-      "blocks": [
-        {
-          "type": "context",
-          "elements": [
-            {
-              "type": "mrkdwn",
-              "text": ":red_circle: *CRÍTICA*"
-            }
-          ]
-        },
-        {
-          "type": "section",
-          "text": {
-            "type": "mrkdwn",
-            "text": "*Datos: los datos no están al día*"
-          }
-        },
-        {
-          "type": "section",
-          "text": {
-            "type": "mrkdwn",
-            "text": ">*Qué hacer:* Revisar por qué no llegó el export de ayer antes de tomar decisiones con este mensaje."
-          }
         }
       ]
     },

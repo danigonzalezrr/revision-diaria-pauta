@@ -111,7 +111,7 @@
         }
       }
     },
-    "fecha_revision": "2026-12-02"
+    "fecha_revision": "2026-11-21"
   },
   "novedades": {
     "nuevas": [
@@ -122,17 +122,6 @@
     "comparado_con": "2026-11-19"
   },
   "alertas": [
-    {
-      "id": "calidad_datos_atrasados_todos",
-      "nivel": "critica",
-      "titulo": "Datos: los datos no están al día",
-      "corto": "todos",
-      "detalle": "El último día con datos es el 20/11 y se esperaba hasta el 30/11 (10 días de atraso). Todo lo que sigue describe la situación a esa fecha, no la de hoy.",
-      "accion": "Revisar por qué no llegó el export de ayer antes de tomar decisiones con este mensaje.",
-      "archivo": "todos",
-      "cifras": {},
-      "dias_activa": null
-    },
     {
       "id": "pacing",
       "nivel": "critica",

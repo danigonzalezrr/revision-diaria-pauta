@@ -1,10 +1,8 @@
-RAÍZ CAPILAR: REVISIÓN DIARIA DEL MIÉRCOLES 02/12/2026
+RAÍZ CAPILAR: REVISIÓN DIARIA DEL SÁBADO 21/11/2026
 
-  Datos al 20/11 (día 20 de 30). Ventas según GA4. 4 críticas, 9 altas.
+  Datos al 20/11 (día 20 de 30). Ventas según GA4. 3 críticas, 9 altas.
 
 ------------------------------------------------------------
-
-:warning: Antes de leer las cifras: hay problemas en los datos de hoy (los datos no están al día). El detalle está en las alertas.
 
 127 de 150  Ventas pagadas (GA4)  Esperadas a hoy: 100
 81,4%  Gasto del mes  $6.510.864 de $8.000.000, con 66,7% del mes
@@ -16,17 +14,9 @@ $68.700  Costo por venta, últimos 7 días  Objetivo $53.333; mes $51.267
 ------------------------------------------------------------
 
 Qué hay que hacer
-:red_circle: 4 críticas      :large_orange_circle: 9 altas      :large_yellow_circle: 5 medias      :new: 2 nuevas hoy
+:red_circle: 3 críticas      :large_orange_circle: 9 altas      :large_yellow_circle: 5 medias      :new: 2 nuevas hoy
 
   CRÍTICAS: ACTUAR HOY
-
-------------------------------------------------------------
-
-  :red_circle: CRÍTICA
-
-Datos: los datos no están al día
-
-Qué hacer: Revisar por qué no llegó el export de ayer antes de tomar decisiones con este mensaje.
 
 ------------------------------------------------------------
 
